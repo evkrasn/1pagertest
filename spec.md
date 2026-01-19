@@ -18,7 +18,7 @@
     *   Process optimization and cost reduction.
     *   IT system development and implementation, process digitalization.
 *   **Experience & Key Achievements (3-5 most impactful, with metrics):**
-    1.  **"Aptrim Group" LLC (2025-Present):** Implementation of EDI and automation (saving 20 hours/week), optimization of 20+ business processes.
+    1.  **"Apstrim Group" LLC (2025-Present):** Implementation of EDI and automation (saving 20 hours/week), optimization of 20+ business processes.
     2.  **"NK JAX" LLC (2023-2025):** Reduction of procurement costs by 18+ million RUB; establishment of a legal entity in Kazakhstan (reducing costs by 7% of turnover); software registration (saving 30% on development); total savings on real estate of 35+ million RUB.
     3.  **"ATLAS" LLC (Earlier):** Management of a portfolio of 3 business centers (6,500 m²) with 100% occupancy and savings of 17+ million RUB; profitable sale of an unfinished construction property.
 *   **Skills (Grouped):**
