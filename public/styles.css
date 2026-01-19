@@ -184,22 +184,12 @@ body {
   justify-content: center;
 }
 
-.hero-image-placeholder {
+.hero-photo {
   width: 350px;
   height: 450px;
-  background: linear-gradient(135deg, var(--color-bg-alt) 0%, #E8E4DE 100%);
+  object-fit: cover;
   border-radius: 8px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
   box-shadow: 0 30px 60px rgba(0, 0, 0, 0.08);
-}
-
-.hero-image-placeholder span {
-  font-family: var(--font-heading);
-  font-size: 4rem;
-  color: var(--color-accent);
-  opacity: 0.5;
 }
 
 .section {
